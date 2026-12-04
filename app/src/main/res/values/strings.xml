@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ScreenTame</string>
+    <string name="a11y_desc">ScreenTame uses this service only to see which app is on screen, so it can count your usage time and show a block screen when a limit is reached. It does not read screen content or anything you type, and no data leaves your phone.</string>
+    <string name="banner_text">ScreenTame is off. Turn on its accessibility service so it can count time and block apps.</string>
+    <string name="enable">Turn on</string>
+    <string name="set_daily_limit">Set daily limit</string>
+    <string name="search_hint">Search apps</string>
+    <string name="hours">Hours</string>
+    <string name="minutes">Minutes</string>
+    <string name="extensions_label">5-minute extensions allowed per day</string>
+    <string name="always_allow">Always allowed (never blocked, not counted in daily total)</string>
+    <string name="loosen_note">Making a limit looser takes effect tomorrow. Making it stricter takes effect now.</string>
+    <string name="times_up">Time\'s up</string>
+    <string name="go_home">Close app</string>
+</resources>
